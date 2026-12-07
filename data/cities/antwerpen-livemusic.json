@@ -7,12 +7,12 @@
    "note": "Live music every weekend",
    "source": "https://www.kellysantwerp.be/",
    "basis": "Own site: 'Every weekend live music at Kelly's'",
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "events": [
     {
-     "id": "lm-kellys-4",
+     "id": "lm-kellys-6",
      "title": "Paul Taggart",
-     "dateStart": "2026-11-27",
+     "dateStart": "2026-12-11",
      "dateEnd": null,
      "type": "concert",
      "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
@@ -20,12 +20,12 @@
      "sources": [
       "https://www.kellysantwerp.be/show-nights/"
      ],
-     "note": "Live music (pop, rock, blues, acoustic)"
+     "note": "21:00"
     },
     {
-     "id": "lm-kellys-5",
-     "title": "Nr. Streetmusicians",
-     "dateStart": "2026-11-28",
+     "id": "lm-kellys-7",
+     "title": "NR Street Musicians",
+     "dateStart": "2026-12-12",
      "dateEnd": null,
      "type": "concert",
      "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
@@ -33,7 +33,124 @@
      "sources": [
       "https://www.kellysantwerp.be/show-nights/"
      ],
-     "note": "Live music (acoustic duo)"
+     "note": "21:00"
+    },
+    {
+     "id": "lm-kellys-8",
+     "title": "Paul Taggart",
+     "dateStart": "2026-12-18",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "21:00"
+    },
+    {
+     "id": "lm-kellys-9",
+     "title": "Ian Kelmer",
+     "dateStart": "2026-12-20",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "19:00"
+    },
+    {
+     "id": "lm-kellys-10",
+     "title": "2 Souls Wandering",
+     "dateStart": "2026-12-21",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "19:00"
+    },
+    {
+     "id": "lm-kellys-11",
+     "title": "Ian Kelmer",
+     "dateStart": "2026-12-22",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "19:00"
+    },
+    {
+     "id": "lm-kellys-12",
+     "title": "NR Street Musicians",
+     "dateStart": "2026-12-23",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "20:00"
+    },
+    {
+     "id": "lm-kellys-13",
+     "title": "Ian Kelmer",
+     "dateStart": "2026-12-27",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "20:00"
+    },
+    {
+     "id": "lm-kellys-14",
+     "title": "2 Souls Wandering",
+     "dateStart": "2026-12-28",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "20:00"
+    },
+    {
+     "id": "lm-kellys-15",
+     "title": "Renée Artist",
+     "dateStart": "2026-12-29",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "20:00"
+    },
+    {
+     "id": "lm-kellys-16",
+     "title": "2 Souls Wandering",
+     "dateStart": "2026-12-30",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kelly's Irish Pub, De Keyserlei 27, 2018 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.kellysantwerp.be/show-nights/"
+     ],
+     "note": "19:00"
     }
    ]
   },
@@ -41,82 +158,169 @@
    "note": "Monthly jazz concerts",
    "source": "https://www.cafehopper.be",
    "basis": "Own site: jazz line-ups and a monthly mailing list 'van al onze concerten'",
-   "checked": "2026-11-23"
+   "checked": "2026-12-07"
   },
   "jazzcafe-de-muze": {
    "note": "Free live jazz most evenings",
    "source": "https://jazzcafedemuze.be/programma/",
    "basis": "Own site: concerts Mon–Thu 21:00, Fri–Sat 22:00, Sun 15:00; 'Alle optredens zijn vrij van inkom' (November programme not online yet on 30 Oct)",
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "events": [
     {
-     "id": "lm-jazzcafe-de-muze-12",
-     "title": "Bram Weijters Trio",
-     "dateStart": "2026-11-23",
+     "id": "lm-jazzcafe-de-muze-17",
+     "title": "Nicolas Rombouts invites",
+     "dateStart": "2026-12-07",
      "dateEnd": null,
      "type": "concert",
      "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
      "partners": [],
      "sources": [
-      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/NOVEMBER-26-A3-web.pdf",
-      "https://jazzcafedemuze.be/programma/"
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
      ],
-     "note": "21:00 · free entry"
+     "note": "21:00 · free · jazz"
     },
     {
-     "id": "lm-jazzcafe-de-muze-13",
-     "title": "SONOGRAM Sessions: Yökaï",
-     "dateStart": "2026-11-26",
+     "id": "lm-jazzcafe-de-muze-18",
+     "title": "De Muze 5",
+     "dateStart": "2026-12-08",
      "dateEnd": null,
      "type": "concert",
      "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
      "partners": [],
      "sources": [
-      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/NOVEMBER-26-A3-web.pdf",
-      "https://jazzcafedemuze.be/programma/"
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
      ],
-     "note": "21:00 · free entry"
+     "note": "21:00 · free · jazz"
     },
     {
-     "id": "lm-jazzcafe-de-muze-14",
-     "title": "Arno Goosens invites",
-     "dateStart": "2026-11-28",
+     "id": "lm-jazzcafe-de-muze-19",
+     "title": "Flamenco Jazz Unit (Tom Van Dyck, Milan Verbist, Wim Eggermont, Piet Verbist)",
+     "dateStart": "2026-12-10",
      "dateEnd": null,
      "type": "concert",
      "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
      "partners": [],
      "sources": [
-      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/NOVEMBER-26-A3-web.pdf",
-      "https://jazzcafedemuze.be/programma/"
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
      ],
-     "note": "22:00 · free entry"
+     "note": "21:00 · free · jazz"
     },
     {
-     "id": "lm-jazzcafe-de-muze-15",
-     "title": "Jasper De Roeck invites",
-     "dateStart": "2026-11-29",
+     "id": "lm-jazzcafe-de-muze-20",
+     "title": "AIR Sessions: RDG Trio",
+     "dateStart": "2026-12-11",
      "dateEnd": null,
      "type": "concert",
      "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
      "partners": [],
      "sources": [
-      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/NOVEMBER-26-A3-web.pdf",
-      "https://jazzcafedemuze.be/programma/"
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
      ],
-     "note": "15:00 · free entry"
+     "note": "22:00 · free · jazz"
     },
     {
-     "id": "lm-jazzcafe-de-muze-3",
-     "title": "TVD Quartet",
-     "dateStart": "2026-11-30",
+     "id": "lm-jazzcafe-de-muze-21",
+     "title": "Lennart Henderickx invites",
+     "dateStart": "2026-12-12",
      "dateEnd": null,
      "type": "concert",
      "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
      "partners": [],
      "sources": [
-      "https://www.milanverbist.be/concerts/"
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
      ],
-     "note": "21:00 · free entry"
+     "note": "22:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-22",
+     "title": "Piet Verbist invites Alex Baboian",
+     "dateStart": "2026-12-13",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "15:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-23",
+     "title": "Bram Weijters pleejs Steijnderds",
+     "dateStart": "2026-12-14",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "21:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-24",
+     "title": "De Muze 5",
+     "dateStart": "2026-12-15",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "21:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-25",
+     "title": "Jeff Mabilde invites",
+     "dateStart": "2026-12-17",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "21:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-26",
+     "title": "Meo Rinaldi invites",
+     "dateStart": "2026-12-18",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "22:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-27",
+     "title": "Thibaut Deryckere invites",
+     "dateStart": "2026-12-19",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "22:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-28",
+     "title": "Matilde Frade Miguez invites",
+     "dateStart": "2026-12-20",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "15:00 · free · jazz"
     },
     {
      "id": "lm-jazzcafe-de-muze-16",
@@ -130,6 +334,84 @@
       "https://www.milanverbist.be/concerts/"
      ],
      "note": "21:00 · free entry"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-29",
+     "title": "De Muze 5",
+     "dateStart": "2026-12-22",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "21:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-30",
+     "title": "Arno Goossens invites",
+     "dateStart": "2026-12-26",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "22:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-31",
+     "title": "Elodie Collin Quartet",
+     "dateStart": "2026-12-27",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "15:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-32",
+     "title": "Julian Vleminckx invites",
+     "dateStart": "2026-12-28",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "21:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-33",
+     "title": "De Muze 5",
+     "dateStart": "2026-12-29",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://jazzcafedemuze.be/wp-content/uploads/2026/11/DECEMBER-26-A3-web.pdf"
+     ],
+     "note": "21:00 · free · jazz"
+    },
+    {
+     "id": "lm-jazzcafe-de-muze-34",
+     "title": "Luc Van Steertegem 4tet",
+     "dateStart": "2027-01-18",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Jazzcafé De Muze, Melkmarkt 15, 2000 Antwerpen",
+     "partners": [],
+     "sources": [
+      "https://www.milanverbist.be/concerts/"
+     ],
+     "note": "21:00 · free · jazz"
     }
    ]
   }
