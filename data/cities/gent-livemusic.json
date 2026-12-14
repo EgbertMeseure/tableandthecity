@@ -9,17 +9,17 @@
    "basis": "Own site: 'concerten op woensdag en donderdag' (plus comedy on Tuesday, DJ nights Wed–Sat)",
    "events": [
     {
-     "id": "lm-charlatan-7",
-     "title": "Willy Belofte – Elis Floreen",
-     "dateStart": "2026-11-25",
+     "id": "lm-charlatan-8",
+     "title": "Cracks",
+     "dateStart": "2026-12-09",
      "dateEnd": null,
      "type": "concert",
      "location": "Charlatan, Vlasmarkt 6, 9000 Gent",
      "partners": [],
      "sources": [
-      "https://www.charlatan.be/agenda/willy-belofte-elis-floreen-c6t1"
+      "https://www.podiuminfo.nl/podium/150/Charlatan/Gent/"
      ],
-     "note": "20:00 · free · alt-pop, indie pop"
+     "note": "21:00"
     },
     {
      "id": "lm-charlatan-5",
@@ -47,104 +47,28 @@
       "https://www.podiuminfo.nl/concertagenda/podium/charlatan/"
      ],
      "note": "18:30"
+    },
+    {
+     "id": "lm-charlatan-9",
+     "title": "In Your Honor – Foo Fighters tribute",
+     "dateStart": "2027-01-09",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Charlatan, Vlasmarkt 6, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://crowdmate.app/venues/ghent/charlatan"
+     ],
+     "note": "21:30"
     }
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-12-07"
   },
   "kinky-star": {
    "note": "Free concerts several nights a week",
    "source": "https://www.kinkystar.com/nl",
    "basis": "Own agenda: concerts most nights, entry 'Gratis'",
    "events": [
-    {
-     "id": "lm-kinky-star-14",
-     "title": "Mengelmoes: Cul Zag (FR) + Coup Dur (BE)",
-     "dateStart": "2026-11-26",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.kinkystar.com/nl"
-     ],
-     "note": "21:00 · free"
-    },
-    {
-     "id": "lm-kinky-star-8",
-     "title": "KINKY KAPOT: Ulrikes Dream (BE) + VerpesT (BE)",
-     "dateStart": "2026-11-28",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.kinkystar.com/nl?page=2"
-     ],
-     "note": "21:00 · free",
-     "image": {
-      "src": "img/events/kinky-star-concerts.webp",
-      "w": 960,
-      "h": 540,
-      "alt": "Kinky Star logo (event image)",
-      "credit": "Kinky Star (kinkystar.com)",
-      "credit_url": "https://www.kinkystar.com/"
-     }
-    },
-    {
-     "id": "lm-kinky-star-9",
-     "title": "STEENROOKSTER: P-stones of death (IT) + Lighterfield (BE)",
-     "dateStart": "2026-12-03",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.kinkystar.com/nl?page=2"
-     ],
-     "note": "21:00 · free",
-     "image": {
-      "src": "img/events/kinky-star-concerts.webp",
-      "w": 960,
-      "h": 540,
-      "alt": "Kinky Star logo (event image)",
-      "credit": "Kinky Star (kinkystar.com)",
-      "credit_url": "https://www.kinkystar.com/"
-     }
-    },
-    {
-     "id": "lm-kinky-star-15",
-     "title": "Garagester: Big Muffin (BE) + Futuro Pelo (FR/BE) + Cemented Minds (FR)",
-     "dateStart": "2026-12-04",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.kinkystar.com/nl?page=2"
-     ],
-     "note": "21:00 · free"
-    },
-    {
-     "id": "lm-kinky-star-10",
-     "title": "Dark Entries Night: Hedera Helix (BE) + Winterstille (BE)",
-     "dateStart": "2026-12-05",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.kinkystar.com/nl?page=2"
-     ],
-     "note": "21:00 · free",
-     "image": {
-      "src": "img/events/kinky-star-concerts.webp",
-      "w": 960,
-      "h": 540,
-      "alt": "Kinky Star logo (event image)",
-      "credit": "Kinky Star (kinkystar.com)",
-      "credit_url": "https://www.kinkystar.com/"
-     }
-    },
     {
      "id": "lm-kinky-star-11",
      "title": "Zwoele Boel: Jojo Bepop (BE) + SAFRAN (BE)",
@@ -167,6 +91,32 @@
      }
     },
     {
+     "id": "lm-kinky-star-18",
+     "title": "KRANK STAR: KRANKSTATION (BE)",
+     "dateStart": "2026-12-10",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://www.kinkystar.com/nl"
+     ],
+     "note": "21:30 · free · blues, rock"
+    },
+    {
+     "id": "lm-kinky-star-19",
+     "title": "Luminous Fest: Mazeys (BE) + RENO (BE)",
+     "dateStart": "2026-12-11",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://www.kinkystar.com/nl"
+     ],
+     "note": "21:00 · free · folk, pop, rock"
+    },
+    {
      "id": "lm-kinky-star-16",
      "title": "IJZERsterK: Ka'Una (BE) + Stonemule (BE)",
      "dateStart": "2026-12-17",
@@ -181,7 +131,7 @@
     },
     {
      "id": "lm-kinky-star-17",
-     "title": "KINKY KAPOT KRISTMAS: Dad Magic (BE) + Lain Fallow (BE) + ???",
+     "title": "KINKY KAPOT KRISTMAS: Dad Magic (BE) + Lain Fallow (BE) + Carroser (BE)",
      "dateStart": "2026-12-18",
      "dateEnd": null,
      "type": "concert",
@@ -199,174 +149,74 @@
       "credit": "Kinky Star (kinkystar.com)",
       "credit_url": "https://www.kinkystar.com/"
      }
+    },
+    {
+     "id": "lm-kinky-star-20",
+     "title": "De Stroate x Kinky Star: Micromagisch (BE) + Gummy Green (BE)",
+     "dateStart": "2026-12-26",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://www.kinkystar.com/nl"
+     ],
+     "note": "21:00 · free · hip hop"
+    },
+    {
+     "id": "lm-kinky-star-21",
+     "title": "KINKY STAR NYE: Rewilding (BE) + Kinky All Stars All Night Long",
+     "dateStart": "2026-12-31",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://www.kinkystar.com/nl?page=2"
+     ],
+     "note": "21:00 · free"
+    },
+    {
+     "id": "lm-kinky-star-22",
+     "title": "IJZERsterK: Beyond Our Sight (BE) + Aspidis (BE)",
+     "dateStart": "2027-01-08",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://www.kinkystar.com/nl?page=2"
+     ],
+     "note": "21:00 · free · metal"
+    },
+    {
+     "id": "lm-kinky-star-23",
+     "title": "KINKY KAPOT: Monodriver (BE) + The Weary (BE)",
+     "dateStart": "2027-01-16",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Kinky Star, Vlasmarkt 9, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://www.kinkystar.com/nl?page=2"
+     ],
+     "note": "21:00 · free · rock"
     }
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-12-07"
   },
   "osm-de-salopette-n6942598387": {
    "note": "Thursday-evening concerts, about monthly",
    "source": "https://de-salopette.be",
    "basis": "Own site lists 'optredens' on Thursday evenings (5 Nov, 3 Dec 2026)",
-   "events": [
-    {
-     "id": "lm-de-salopette-2",
-     "title": "Line De Dauw",
-     "dateStart": "2026-12-03",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "De Salopette, Steendam 57, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://de-salopette.be"
-     ],
-     "note": "20:30",
-     "image": {
-      "src": "img/events/de-salopette-concerts.webp",
-      "w": 960,
-      "h": 540,
-      "alt": "De Salopette logo (event image)",
-      "credit": "De Salopette (de-salopette.be)",
-      "credit_url": "https://de-salopette.be"
-     }
-    }
-   ],
-   "checked": "2026-11-23"
+   "events": [],
+   "checked": "2026-12-07"
   },
   "hot-club-gent": {
    "note": "Concerts and jam sessions most nights",
    "source": "https://www.hotclub.gent/programma.php",
    "basis": "Own agenda: concerts + jam sessions Mon–Thu and Sun every week (Nov 2026)",
    "events": [
-    {
-     "id": "lm-hot-club-gent-20",
-     "title": "Classic Jazz Sessions: Le Ton d'Anton",
-     "dateStart": "2026-11-23",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=11&jaar=2026"
-     ],
-     "note": "21:00 · jazz"
-    },
-    {
-     "id": "lm-hot-club-gent-21",
-     "title": "Words & Birds",
-     "dateStart": "2026-11-24",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=11&jaar=2026"
-     ],
-     "note": "21:00 · jazz"
-    },
-    {
-     "id": "lm-hot-club-gent-22",
-     "title": "Mercredis Libres: G.A.P + Bart Maris' Jam",
-     "dateStart": "2026-11-25",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=11&jaar=2026"
-     ],
-     "note": "21:00 · jazz"
-    },
-    {
-     "id": "lm-hot-club-gent-6",
-     "title": "Hot Cats de Gand: Robin Elsmoortel Trio",
-     "dateStart": "2026-11-26",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=11&jaar=2026"
-     ],
-     "note": "21:00 · concert & jam session"
-    },
-    {
-     "id": "lm-hot-club-gent-9",
-     "title": "Jazzventures: Luiz Marquez' Mezcal",
-     "dateStart": "2026-11-29",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=11&jaar=2026"
-     ],
-     "note": "21:00 · Latin & pre-Columbian jazz"
-    },
-    {
-     "id": "lm-hot-club-gent-10",
-     "title": "Classic Jazz Sessions: Mas Jazz Messengers + jam",
-     "dateStart": "2026-11-30",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=11&jaar=2026"
-     ],
-     "note": "21:00 · hard bop, concert & jam session"
-    },
-    {
-     "id": "lm-hot-club-gent-11",
-     "title": "Birds of Swing Sessions (Waso De Cauter)",
-     "dateStart": "2026-12-01",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=12&jaar=2026"
-     ],
-     "note": "21:00 · swing to hard bop jam concert"
-    },
-    {
-     "id": "lm-hot-club-gent-23",
-     "title": "Les Mercredis Libres",
-     "dateStart": "2026-12-02",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=12&jaar=2026"
-     ],
-     "note": "21:00 · jazz & free impro, concert & jam session"
-    },
-    {
-     "id": "lm-hot-club-gent-24",
-     "title": "Hot Cats de Gand",
-     "dateStart": "2026-12-03",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=12&jaar=2026"
-     ],
-     "note": "21:00 · contemporary jazz & standards, concert & jam session"
-    },
-    {
-     "id": "lm-hot-club-gent-25",
-     "title": "Jazzventures",
-     "dateStart": "2026-12-06",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Hot Club Gent, Schuddevisstraatje 2, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.hotclub.gent/programma.php?maand=12&jaar=2026"
-     ],
-     "note": "21:00 · jazz concert"
-    },
     {
      "id": "lm-hot-club-gent-12",
      "title": "Classic Jazz Sessions: Dancehall Shakin'",
@@ -498,83 +348,13 @@
      "note": "21:00 · jazz concert"
     }
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-12-07"
   },
   "missy-sippy": {
    "note": "Weekly blues and roots concerts and jams",
    "source": "https://missy-sippy.be/",
    "basis": "Own site: 'wekelijks passeren concerten, jams, dj-sets en dansavonden de revue'",
    "events": [
-    {
-     "id": "lm-missy-sippy-12",
-     "title": "Donovan Keith Band (US)",
-     "dateStart": "2026-11-24",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Missy Sippy, Klein Turkije 16, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.eventbrite.be/e/donovan-keith-band-us-soul-blues-funk-missy-sippy-tickets-2004946174981",
-      "https://www.eventbrite.be/o/missy-sippy-blues-rootsclub-15684692641"
-     ],
-     "note": "21:00 · free · soul, blues, funk"
-    },
-    {
-     "id": "lm-missy-sippy-13",
-     "title": "Buckle Up Burnd",
-     "dateStart": "2026-11-26",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Missy Sippy, Klein Turkije 16, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.eventbrite.be/e/buckle-up-burnd-missy-sippy-tickets-2005020328777",
-      "https://www.eventbrite.be/o/missy-sippy-blues-rootsclub-15684692641"
-     ],
-     "note": "21:00 · free"
-    },
-    {
-     "id": "lm-missy-sippy-14",
-     "title": "Jane's Journey",
-     "dateStart": "2026-11-29",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Missy Sippy, Klein Turkije 16, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.eventbrite.be/e/janes-journey-missy-sippy-tickets-2005027189297",
-      "https://www.eventbrite.be/o/missy-sippy-blues-rootsclub-15684692641"
-     ],
-     "note": "20:30 · free"
-    },
-    {
-     "id": "lm-missy-sippy-15",
-     "title": "Rebecca Haffner + Band",
-     "dateStart": "2026-12-01",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Missy Sippy, Klein Turkije 16, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.eventbrite.be/e/rebecca-haffner-band-missy-sippy-tickets-2005029747950",
-      "https://www.eventbrite.be/o/missy-sippy-blues-rootsclub-15684692641"
-     ],
-     "note": "21:00 · free"
-    },
-    {
-     "id": "lm-missy-sippy-9",
-     "title": "Missy Sippy All Stars – Sunday Sessions",
-     "dateStart": "2026-12-06",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Missy Sippy, Klein Turkije 16, 9000 Gent",
-     "partners": [],
-     "sources": [
-      "https://www.eventbrite.be/e/missy-sippy-all-stars-sunday-sessions-tickets-2002621572031",
-      "https://missy-sippy.be/"
-     ],
-     "note": "20:30"
-    },
     {
      "id": "lm-missy-sippy-10",
      "title": "Missy Sippy All Stars – Muddy Sippy Sessions",
@@ -601,9 +381,22 @@
       "https://www.eventbrite.be/o/missy-sippy-blues-rootsclub-15684692641"
      ],
      "note": "20:30 · free · blues session hosted by Matt T Mahony"
+    },
+    {
+     "id": "lm-missy-sippy-17",
+     "title": "Missy Sippy All Stars – Muddy Sippy Sessions",
+     "dateStart": "2027-01-17",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "Missy Sippy, Klein Turkije 16, 9000 Gent",
+     "partners": [],
+     "sources": [
+      "https://missy-sippy.be/"
+     ],
+     "note": "20:30"
     }
    ],
-   "checked": "2026-11-23"
+   "checked": "2026-12-07"
   }
  }
 }
