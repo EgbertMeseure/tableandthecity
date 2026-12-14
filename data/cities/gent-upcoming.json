@@ -1,6 +1,6 @@
 {
  "city": "gent",
- "dateChecked": "2026-11-30",
+ "dateChecked": "2026-12-14",
  "timezone": "Europe/Brussels",
  "about": "Announced openings that are NOT open yet (restaurants, cafés & bars, coffee, bakeries). Shown on the site under New → Opening soon. expectedOpening = YYYY-MM-DD | YYYY-MM | YYYY | \"soon\"; once that date/period has passed (Europe/Brussels, computed in the browser) the record shows as \"Just opened\" until it is moved into gent.json (see update.md). Unknown fields are null; nothing invented. `opening: 'YYYY-MM'` is accepted as an alias of expectedOpening. Cards show 'Opening soon · <Month>' (year added beyond the next 3 months); once the month has passed the place shows as 'New since <Month YYYY>' automatically.",
  "excludedChecked": {
@@ -23,7 +23,10 @@
    "Lunchbar ROMM, Jozef Kluyskensstraat 29 (opened 16 Nov 2026 – moved into the guide 2026-11-16)",
    "Rosas, Hoogpoort 29 (opened week of 9–15 Nov 2026 – added to the guide 2026-11-23)",
    "Karaf, Annonciadenstraat 4 (natural-wine bar, opened Oct 2026 – added to the guide 2026-11-30)",
-   "Rosse Vos, Dampoortstraat 31 (day café, opened Nov 2026 – added to the guide 2026-11-30)"
+   "Rosse Vos, Dampoortstraat 31 (day café, opened Nov 2026 – added to the guide 2026-11-30)",
+   "Nara, Oudburg 23 (Syrian restaurant, opened mid-Oct 2026 – added to the guide 2026-12-14)",
+   "Halt, Leo Tertzweillaan 12, Gentbrugge (specialty coffee & lunch bar, soft opening early Dec 2026 – added to the guide 2026-12-14)",
+   "Sapore, Bennesteeg 23 (Italian sharing-plates restaurant, opened Aug 2026 – added to the guide 2026-12-14)"
   ],
   "notEnoughInfo": [
    "MTM group (Mòris, Bianca…) takes over an unnamed Gentse brasserie in Oct 2026 (HLN 24 Sep 2026) — name secret",
@@ -31,7 +34,9 @@
    "Bakkerij Bloch second shop \"aan de rand van Gent\" — no date found",
    "Successor of Grade, Ledebergplein (no details, 2026-10-26)",
    "Theehuis + tweedehandswinkel by Ruth (41) in Gent (Nieuwsblad 7 Oct 2026; name/address not found – tea house with second-hand shop, not added)",
-   "Social restaurant of Nieuw Gent, Rerum Novarumplein (city of Gent: opens summer 2027, name not chosen yet; stad.gent 10 Nov 2026)"
+   "Social restaurant of Nieuw Gent, Rerum Novarumplein (city of Gent: opens summer 2027, name not chosen yet; stad.gent 10 Nov 2026)",
+   "Rust., Rabotstraat 37 (ex-Ouest; specialty coffee bar + brunch/workshops of Natalie Van der Ween; Nieuwsblad 5 Dec 2026 'nu opent'; location revealed 15 Nov 2026 on GoGetFunding; Google Maps 14 Dec 2026 shows two listings at Rabotstraat 37 ('Rust.' with 'Gaat open op di om 09:00', and 'Rust Slow Coffee' without hours) – no confirmed opening date/month or full hours yet, watch)",
+   "Kaffee Allez (sports coffee bar of Pieterjan Serruys & Justine De Nys) – leaving Sint-Joriskaai, new coffee bar at Giedon, Oostakker expected May 2027 (Nieuwsblad 7 Dec 2026) – relocation of an existing bar, far off; watch"
   ],
   "outOfScopeOrStale": [
    "The Bakery by Joost Arijs \"opens 9 December\" — 2022 press release, already open",
@@ -57,7 +62,14 @@
    "Palais des Thés, Gent (tea shop with 250+ teas, HLN 'NET OPEN' 27 Nov 2026 – retail, not horeca)",
    "Tush burger restaurant (5th anniversary, HLN Nov 2026 – burgers, not new)",
    "Ô Gand City, Botermarkt 4 (HLN restotip 19 Nov 2026; opened Feb 2023 – not new)",
-   "Stoom sauna (HLN 'NET OPEN' Nov 2026 – not horeca)"
+   "Stoom sauna (HLN 'NET OPEN' Nov 2026 – not horeca)",
+   "Koffeine 2nd location near Gent-Sint-Pieters (Zoran Stankovski; HLN 'NET OPEN' 10 Dec 2026) – Koffeine already in the guide (Lange Kruisstraat 6); new address not found yet",
+   "Arigato Treats, Sint-Amandsberg (takeaway coffee & home bakes, HLN 'NET OPEN' 11 Dec 2026) – takeaway-only, not added",
+   "Cotti Coffee, Gent (HLN 8 Dec 2026) – chain",
+   "Clévin Sparkling Wines (Bruno Saelens; Nieuwsblad 12 Dec 2026) – champagne importer/atelier with monthly tastings, retail not horeca",
+   "Pitabar döner croissant (Nieuwsblad 12 Dec 2026) – fast food",
+   "Jo's one-off restaurant with people with disabilities (HLN 8 Dec 2026) – school project, not a permanent place",
+   "Rosita's by Tex Mex (Luis Dewaele, Nieuwsblad 11 Dec 2026) – Oostende, not Gent"
   ]
  },
  "upcoming": [
@@ -94,7 +106,7 @@
     "https://www.nieuwsblad.be/regio/oost-vlaanderen/regio-gent/gent/bekende-gentse-club-verdwijnt-na-ruim-25-jaar-en-viert-dat-met-een-maand-vol-laatste-feesten-de-cirkel-is-rond/162495399.html"
    ],
    "announcedBy": "HLN, 9 Oct 2026; Nieuwsblad, Oct 2026",
-   "dateChecked": "2026-11-30"
+   "dateChecked": "2026-12-14"
   },
   {
    "id": "sint-annakerk-restaurant-wijnbar",
@@ -128,7 +140,7 @@
     "https://avs.be/nieuws/renovatiewerken-sint-annakerk-schieten-op-opening-voorzien-tegen-eind-2027"
    ],
    "announcedBy": "Delhaize press release, 3 Sep 2026; AVS, 23 Jun 2026",
-   "dateChecked": "2026-11-30"
+   "dateChecked": "2026-12-14"
   }
  ]
 }
