@@ -610,6 +610,7 @@
 "Choose a country": "Elige un país",
 "Soon as an app on the App Store and Google Play": "Pronto como app en App Store y Google Play",
 "Drag to spin the globe · tap the gold light": "Arrastra para girar el globo · toca la luz dorada",
+"Back to countries": "Volver a los países",
 "Choose your city": "Elige tu ciudad",
 "More countries are on their way.": "Pronto llegarán más países.",
 "Coming soon to the guide": "Muy pronto en la guía",

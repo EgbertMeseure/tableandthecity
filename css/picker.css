@@ -13,7 +13,9 @@ body.cp{background:#050607;color:#fff;font-family:var(--sans);min-height:100vh;m
 .cp-opt:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .cp-opt.is-sel,.cp-opt:active{background:var(--blue);border-color:var(--blue);color:var(--blue-ink)}
 .cp-n{font-size:11px;color:var(--accent-soft)}
-.cp-back{margin:16px auto 0;display:block;background:none;border:0;color:var(--text-2);font:500 13px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cp-back{display:inline-flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:44px;margin:0 0 18px;padding:10px 16px;border:1px solid var(--blue);border-radius:3px;background:transparent;color:var(--blue);font:500 14px/1.2 var(--sans);letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+.cp-back:hover,.cp-back:active{background:var(--blue);color:var(--blue-ink)}
+.cp-back:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .cp-back[hidden]{display:none}
 .cp-foot{margin:20px 0 0;font-size:12px;color:var(--mute-2)}
 .cp-foot::before{content:"";display:block;width:24px;height:1px;background:var(--accent);margin:0 auto 14px}

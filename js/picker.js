@@ -29,7 +29,7 @@
     var b = e.target.closest('[data-co]'); if (b) { showCities(+b.dataset.co, true); return; }
     var a = e.target.closest('[data-city]'); if (a) { try { localStorage.setItem(KEY, a.dataset.city); } catch (x) {} }
   });
-  back.addEventListener('click', function () { if (history.state && history.state.cp != null) history.back(); else { showCountries(); focusFirst(); } });
+  back.addEventListener('click', function () { showCountries(); focusFirst(); if (history.state && history.state.cp != null) { try { history.replaceState(null, ''); } catch (e) {} } });
   fetch('data/cities.json').then(function (r) { return r.json(); }).then(function (cfg) {
     countries = (cfg.countries || []).map(function (co) {
       return { id: String(co.code).toLowerCase(), name: co.name, act: (co.cities || []).filter(function (c) { return c.active; }).map(function (c) { return { id: c.id, name: c.nameEn || c.name }; }) };
