@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /stats-3ig3xdi5.html
+Disallow: /offline.html
+Disallow: /promote-thanks.html
+Disallow: /world.html
+Disallow: /changes.html
+
+Sitemap: https://www.tableandthecity.com/sitemap.xml

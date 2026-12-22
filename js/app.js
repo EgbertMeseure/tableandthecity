@@ -66,6 +66,39 @@
   $('#lbl-ev').textContent = `${E.filter(isUpcoming).length} upcoming events & collaborations`;
   $('#explore-title').textContent = `All places in ${CITY}`;   // "About the data" + "Latest changes" live on about.html (js/info.js)
   { const md = document.querySelector('meta[name="description"]'); if (md && city.description) md.content = city.description; }
+  {
+    const cityCanon = city.id === 'gent' ? 'https://www.tableandthecity.com/be/gent/' : `https://www.tableandthecity.com/guide.html?country=be&city=${encodeURIComponent(city.id)}`;
+    const cityDesc = city.description || `Curated guide to ${CITY}: ${R.length} restaurants, cafés, coffee and artisan bakeries on Table and the City.`;
+    const setM = (sel, val) => { const el = document.querySelector(sel); if (el && val) el.setAttribute(el.tagName === 'LINK' ? 'href' : 'content', val); };
+    setM('link[rel="canonical"]', cityCanon);
+    setM('meta[name="description"]', cityDesc);
+    setM('meta[property="og:title"]', document.title);
+    setM('meta[property="og:description"]', cityDesc);
+    setM('meta[property="og:url"]', cityCanon);
+    const curated = R.filter(x => x.curated).slice(0, 50);
+    const sampleGent = new Set(['a-food-affair','afsnis','alberte','arbane','atelier-joost-arijs','baba-jacquet','bakker-klaas-wintercircus','baptist','bar-bassie','bar-bidon']);
+    const ld = {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: document.title,
+      description: cityDesc,
+      url: cityCanon,
+      isPartOf: { '@type': 'WebSite', name: 'Table and the City', url: 'https://www.tableandthecity.com/' },
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: curated.length,
+        itemListElement: curated.map((x, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: x.name,
+          url: (city.id === 'gent' && sampleGent.has(x.id))
+            ? `https://www.tableandthecity.com/be/gent/${encodeURIComponent(x.id)}/`
+            : `https://www.tableandthecity.com/restaurant.html?country=be&city=${encodeURIComponent(city.id)}&id=${encodeURIComponent(x.id)}`
+        }))
+      }
+    };
+    const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
+  }
   if (notice) { $('#city-notice').hidden = false; $('#city-notice').textContent = notice; }
 
   // ---- breakfast & brunch: confirmed (sourced) values; 'early' = opens ≤ 10:00 by sourced hours, no breakfast claim ----

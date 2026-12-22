@@ -19,10 +19,58 @@
   const long = { day: 'numeric', month: 'long', year: 'numeric' };
   TG.renderFooter(cfg, city);
   document.title = `${r.name} — ${city.name} — Table and the City`;
-  const canon = `https://www.tableandthecity.com/${cityUrl('restaurant.html', city.id, '&id=' + encodeURIComponent(r.id))}`;
-  document.querySelector('meta[property="og:title"]').content = `${r.name} — Table and the City`;
-  document.querySelector('meta[property="og:url"]').content = canon;
+  const SAMPLE_GENT = new Set(['a-food-affair','afsnis','alberte','arbane','atelier-joost-arijs','baba-jacquet','bakker-klaas-wintercircus','baptist','bar-bassie','bar-bidon']);
+  const WRONG_HOURS_IDS = new Set(['osm-bassin-n7783901382']);   // known wrong hours (Bassin, Gent): never emit in structured data
+  const canon = (city.id === 'gent' && SAMPLE_GENT.has(r.id))
+    ? `https://www.tableandthecity.com/be/gent/${encodeURIComponent(r.id)}/`
+    : `https://www.tableandthecity.com/restaurant.html?country=be&city=${encodeURIComponent(city.id)}&id=${encodeURIComponent(r.id)}`;
+  const cityCanon = city.id === 'gent' ? 'https://www.tableandthecity.com/be/gent/' : `https://www.tableandthecity.com/guide.html?country=be&city=${encodeURIComponent(city.id)}`;
+  const placeDesc = (() => {
+    const bits = [r.name];
+    const cat = catLabel(r) || '';
+    const cuis = known(r.cuisine) ? r.cuisine : '';
+    if (cuis && cuis.toLowerCase() !== cat.toLowerCase()) bits.push(cat ? `${cuis} (${cat.toLowerCase()})` : cuis);
+    else if (cat) bits.push(cat);
+    const loc = r.neighbourhood ? `${r.neighbourhood}, ${city.name}` : city.name;
+    const extras = [];
+    if (known(r.priceLevel)) extras.push(r.priceLevel);
+    if (r.distinctions && r.distinctions.michelin) extras.push(r.distinctions.michelin);
+    if (r.distinctions && r.distinctions.gaultMillau) extras.push(`Gault&Millau ${r.distinctions.gaultMillau}/20`);
+    return (`${bits.join(' — ')} in ${loc}${extras.length ? ' · ' + extras.join(', ') : ''}. Address, details and practical info on Table and the City.`).slice(0, 160);
+  })();
+  const mdEl = document.querySelector('meta[name="description"]'); if (mdEl) mdEl.content = placeDesc;
+  const ogT = document.querySelector('meta[property="og:title"]'); if (ogT) ogT.content = `${r.name} — ${city.name} — Table and the City`;
+  const ogD = document.querySelector('meta[property="og:description"]'); if (ogD) ogD.content = placeDesc;
+  const ogU = document.querySelector('meta[property="og:url"]'); if (ogU) ogU.content = canon;
   document.head.insertAdjacentHTML('beforeend', `<link rel="canonical" href="${esc(canon)}">`);
+  {
+    const catKey = String(r.category || r.type || '').toLowerCase();
+    const schemaType = ({ bakery: 'Bakery', patisserie: 'Bakery', coffee_bar: 'CafeOrCoffeeShop', coffee_house: 'CafeOrCoffeeShop', cafe: 'CafeOrCoffeeShop', cocktail_bar: 'BarOrPub', wine_bar: 'BarOrPub', brown_cafe: 'BarOrPub', dance_cafe: 'BarOrPub', irish_pub: 'BarOrPub' })[catKey] || 'Restaurant';
+    const addr = { '@type': 'PostalAddress', addressLocality: city.name, addressCountry: 'BE' };
+    if (r.address) { const st = r.address.split(',')[0].trim(); if (st) addr.streetAddress = st; }
+    if (r.postalCode) addr.postalCode = String(r.postalCode);
+    const ld = { '@context': 'https://schema.org', '@type': schemaType, name: r.name, url: canon, address: addr };
+    if (r.lat != null && r.lng != null) ld.geo = { '@type': 'GeoCoordinates', latitude: r.lat, longitude: r.lng };
+    if (known(r.cuisine) && r.cuisine.toLowerCase() !== 'restaurant') ld.servesCuisine = r.cuisine;
+    if (known(r.priceLevel)) ld.priceRange = r.priceLevel;
+    if (r.phone) ld.telephone = r.phone;
+    const sameAs = [r.website, r.instagram].filter(u => typeof u === 'string' && /^https?:\/\//.test(u));
+    if (sameAs.length) ld.sameAs = sameAs;
+    if (r.reservation_url && /^https?:\/\//.test(r.reservation_url)) ld.acceptsReservations = r.reservation_url;
+    const conflict = String(r.dataConflict || '').toLowerCase();
+    if (!WRONG_HOURS_IDS.has(r.id) && !/hour|uur|uren/.test(conflict) && known(r.openingHours)) ld.openingHours = r.openingHours;
+    if (r.summary) ld.description = String(r.summary).slice(0, 300);
+    // Never emit aggregateRating/review (third-party Google ratings must not be marked up as our own reviews)
+    const bc = {
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Table and the City', item: 'https://www.tableandthecity.com/' },
+        { '@type': 'ListItem', position: 2, name: city.name, item: cityCanon },
+        { '@type': 'ListItem', position: 3, name: r.name, item: canon }
+      ]
+    };
+    for (const item of [ld, bc]) { const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(item); document.head.appendChild(s); }
+  }
   // ---- hero: a real, freely licensed photo of the restaurant if we have one; otherwise a neutral typographic hero ----
   const own = TG.realPhotos(r);
   const pk = r.photoHold ? {} : TG.pickOf(r);   // the photo research's pick (own website photo or own Instagram post) leads
