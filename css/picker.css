@@ -1,0 +1,23 @@
+/* Table and the City – homepage country → city chooser (replaces the globe landing). Petrol = selected, gold = small details only. */
+html,body{margin:0;min-height:100%}
+body.cp{background:#050607;color:#fff;font-family:var(--sans);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.cp-top{padding:22px clamp(18px,4vw,48px)}
+.cp-top .logo__img{height:34px;width:auto;display:block}
+.cp-wrap{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 18px 28px}
+.cp-modal{background:var(--paper);color:var(--text);width:100%;max-width:440px;box-sizing:border-box;padding:34px 30px 26px;border-radius:4px;box-shadow:0 24px 70px rgba(0,0,0,.55);text-align:center}
+.cp-eyebrow{margin:0 0 10px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft)}
+.cp-title{margin:0 0 22px;font-family:var(--serif);font-weight:500;font-size:clamp(26px,5vw,32px);line-height:1.15}
+.cp-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cp-opt{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid var(--hairline);border-radius:3px;background:#fff;color:var(--text);font:500 15px/1.2 var(--sans);letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.cp-opt:hover{border-color:var(--blue)}
+.cp-opt:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.cp-opt.is-sel,.cp-opt:active{background:var(--blue);border-color:var(--blue);color:var(--blue-ink)}
+.cp-n{font-size:11px;color:var(--accent-soft)}
+.cp-back{margin:16px auto 0;display:block;background:none;border:0;color:var(--text-2);font:500 13px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cp-back[hidden]{display:none}
+.cp-foot{margin:20px 0 0;font-size:12px;color:var(--mute-2)}
+.cp-foot::before{content:"";display:block;width:24px;height:1px;background:var(--accent);margin:0 auto 14px}
+.cp-links{margin:22px 0 0;font-size:12px;color:rgba(255,255,255,.6)}
+.cp-links a,.cp-link{color:rgba(255,255,255,.75);background:none;border:0;font:inherit;cursor:pointer;padding:0;text-decoration:none}
+.cp-links a:hover,.cp-link:hover{color:#fff}
+@media (max-width:520px){.cp-modal{padding:28px 20px 22px}.cp-top{padding:18px}}
