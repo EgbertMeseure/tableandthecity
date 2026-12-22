@@ -14,4 +14,7 @@
    Add a category to extend it (e.g. 'gastro-bistro', 'bistro', 'brasserie', 'casual'), or '*' for all restaurants. */
 /* igProfileEmbeds: false = never show Instagram's profile-grid embed (it shows whatever the place posted last, often people);
    only reviewed single posts (food / drinks / interior) are shown. */
-window.TG_CONFIG = { BOOKING_BUTTON_TYPES: ['fine dining'], igCardEmbeds: false, igProfileEmbeds: false, googleMapsKey: '', FEEDBACK_FORMSUBMIT: 'https://formsubmit.co/ajax/info@tableandthecity.com', FEEDBACK_ENDPOINT: 'https://api.web3forms.com/submit', FEEDBACK_ACCESS_KEY: 'd45080e6-45bf-4063-a51d-61f998e37d40', FEEDBACK_EMAIL: 'info@tableandthecity.com' };
+/* ADSENSE_CLIENT: the AdSense publisher ID (one account for all of Egbert's sites). ADSENSE_SLOTS: one ad-unit ID per spot (city = guide page
+   under the list, place = place page above the footer). While every slot is empty NOTHING is shown and no Google script loads (no cookies).
+   Only switch a slot on after the Google consent message (Privacy & messaging, European regulations) is published for this site. */
+window.TG_CONFIG = { ADSENSE_CLIENT: 'ca-pub-2689896513575162', ADSENSE_SLOTS: { city: '', place: '' }, BOOKING_BUTTON_TYPES: ['fine dining'], igCardEmbeds: false, igProfileEmbeds: false, googleMapsKey: '', FEEDBACK_FORMSUBMIT: 'https://formsubmit.co/ajax/info@tableandthecity.com', FEEDBACK_ENDPOINT: 'https://api.web3forms.com/submit', FEEDBACK_ACCESS_KEY: 'd45080e6-45bf-4063-a51d-61f998e37d40', FEEDBACK_EMAIL: 'info@tableandthecity.com' };

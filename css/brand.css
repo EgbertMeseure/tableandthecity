@@ -374,3 +374,6 @@ html,body{overflow-x:clip}
 @media (max-width:760px){.wl-top__right .langsel__btn{height:34px;padding:0 10px}}
 .wl-lb-short{display:none}
 @media (max-width:480px){.wl-top__right .langsel__btn{padding:0 8px 0 10px;gap:4px}html:not([lang="en"]) .wl-lb-full{display:none}html:not([lang="en"]) .wl-lb-short{display:inline}html:not([lang="en"]) .wl-listbtn{white-space:nowrap}}
+
+/* consent "Privacy and cookie settings" button (js/ads.js): only visible once Google's consent API is ready */
+[data-consent-link][hidden]{display:none!important}

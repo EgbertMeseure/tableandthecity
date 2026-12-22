@@ -1235,3 +1235,11 @@ a.card.bw-host{position:relative}
 .ft-more[open] summary::before{content:"–"}
 .ft-more .ftgrid{margin-top:10px}
 .ftgrid--unk .ft{min-height:40px;color:var(--text-3);font-weight:400}
+
+/* AdSense slots (js/ads.js): hidden until switched on; fixed reserved height so the page never jumps; collapses when unfilled */
+.adslot{max-width:970px;margin:40px auto;padding:0 22px;box-sizing:border-box}
+.adslot[hidden]{display:none}
+.adslot__lbl{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#8a8a8a;margin:0 0 6px;text-align:center}
+.adslot ins.adsbygoogle{min-height:250px}
+@media (max-width:900px){.adslot{margin:28px auto;padding:0 16px}.adslot ins.adsbygoogle{min-height:280px}}
+.adslot ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}

@@ -894,5 +894,20 @@
 "Source: {raw}": "Bron: {raw}",
 "Hours:": "Uren:",
 "Data © OpenStreetMap contributors (ODbL)": "Data © OpenStreetMap-bijdragers (ODbL)",
-"Booking link taken from {raw}": "Reserveringslink overgenomen van {raw}"
+"Booking link taken from {raw}": "Reserveringslink overgenomen van {raw}",
+"Advertisement": "Advertentie",
+"Contact": "Contact",
+"Publisher": "Uitgever",
+"Publisher: Egbert Meseure (VAT: BE0739734173, Belgium).": "Uitgever: Egbert Meseure (btw: BE0739734173, België).",
+"Contact — Table and the City": "Contact — Table and the City",
+"Table and the City is an independent restaurant guide to Belgian cities, made in Belgium.": "Table and the City is een onafhankelijke restaurantgids voor Belgische steden, gemaakt in België.",
+"Get in touch": "Contacteer ons",
+"For questions, corrections, a new address or a collaboration, email us:": "Voor vragen, correcties, een nieuw adres of een samenwerking, mail ons:",
+"You can also suggest a place or report a correction with the forms in the guide.": "Je kunt ook een zaak tippen of een correctie melden via de formulieren in de gids.",
+"There are no accounts or logins and no analytics trackers. We do not sell your data. Ads on some pages come from Google AdSense: see Advertising below.": "Er zijn geen accounts of logins en geen analysetrackers. We verkopen je gegevens niet. Advertenties op sommige pagina's komen van Google AdSense: zie Advertenties hieronder.",
+"Advertising (Google AdSense)": "Advertenties (Google AdSense)",
+"Some pages show ads from Google AdSense, run by Google Ireland Limited. Google is a separate third party and may use cookies or similar technologies to show ads, limit how often you see them, measure them and prevent fraud.": "Sommige pagina's tonen advertenties van Google AdSense, beheerd door Google Ireland Limited. Google is een aparte derde partij en kan cookies of vergelijkbare technologieën gebruiken om advertenties te tonen, te beperken hoe vaak je ze ziet, ze te meten en fraude te voorkomen.",
+"Visitors in the EEA, the UK and Switzerland are first asked for their choice through Google's consent message, a consent tool certified by Google. If you consent, ads can be personalised based on your earlier visits to this and other sites. If you do not, Google shows non-personalised ads, based on limited data such as the page and your approximate location; cookies may still be used for frequency capping, measurement and fraud prevention.": "Bezoekers in de EER, het VK en Zwitserland krijgen eerst de keuze via de toestemmingsmelding van Google, een door Google gecertificeerde toestemmingstool. Geef je toestemming, dan kunnen advertenties gepersonaliseerd worden op basis van je eerdere bezoeken aan deze en andere sites. Zo niet, dan toont Google niet-gepersonaliseerde advertenties, op basis van beperkte gegevens zoals de pagina en je ruwe locatie; cookies kunnen dan nog gebruikt worden om de frequentie te beperken, te meten en fraude te voorkomen.",
+"You can change or withdraw your choice at any time with the button below. You can also turn off personalised ads in Google's My Ad Center (myadcenter.google.com) and read how Google uses data at policies.google.com/technologies/partner-sites.": "Je kunt je keuze altijd wijzigen of intrekken met de knop hieronder. Je kunt gepersonaliseerde advertenties ook uitzetten in Google's Mijn Advertentiecentrum (myadcenter.google.com) en lezen hoe Google gegevens gebruikt op policies.google.com/technologies/partner-sites.",
+"Privacy and cookie settings": "Privacy- en cookie-instellingen"
 };
