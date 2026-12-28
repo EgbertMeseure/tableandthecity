@@ -17802,7 +17802,7 @@
    "currentMenuNote": "unknown",
    "status": "open",
    "statusNote": "",
-   "dataConflict": "Nieuwsblad 16 Dec 2026 says the couple opened 'enkele weken geleden' (a few weeks ago), but OpenStreetMap node 14230351176 'Bloom & Table' (amenity=restaurant, cuisine=sushi;brunch) was created on 29 Sep 2026, and a Google Maps owner post is dated 25 Oct 2026. September 2026 used as opening month.",
+   "dataConflict": null,
    "dateChecked": "2026-12-28",
    "lastChanged": "2026-12-28",
    "city": "gent",
@@ -17860,7 +17860,7 @@
    },
    "openingHours": "Tu-Su 12:00-22:00; Mo off",
    "openingHoursSource": "https://www.bloomtable.be/ ('Dinsdag - zondag 12:00 - 22:00, maandag gesloten') + Nieuwsblad 16 Dec 2026 + OpenStreetMap + Google Maps (Monday closed, read 2026-12-28)",
-   "notes": "Missed by earlier weekly runs (Nieuwsblad 16 Dec 2026 was logged as 'location not identified' on 2026-12-21). Sit-down restaurant with table reservations, not all-you-can-eat.",
+   "notes": "Missed by earlier weekly runs (Nieuwsblad 16 Dec 2026 was logged as 'location not identified' on 2026-12-21). Sit-down restaurant with table reservations, not all-you-can-eat. Opening-month conflict: Nieuwsblad 16 Dec 2026 says the couple opened 'enkele weken geleden' (a few weeks ago), but OpenStreetMap node 14230351176 'Bloom & Table' (amenity=restaurant, cuisine=sushi;brunch) was created on 29 Sep 2026, and a Google Maps owner post is dated 25 Oct 2026. September 2026 used as opening month.",
    "team": "Raju Dhakal & Vijeta Chhitra",
    "origin": "research-2026-12-28"
   }
