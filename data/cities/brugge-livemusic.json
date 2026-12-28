@@ -7,12 +7,12 @@
    "note": "Jazz or blues on Friday and Saturday",
    "source": "https://www.27bflat.be/nl/",
    "basis": "Own site: 'Kom vrijdag en zaterdag naar één van onze unieke jazz- of blues concerten'",
-   "checked": "2026-12-07",
+   "checked": "2026-12-21",
    "events": [
     {
-     "id": "lm-27b-flat-3",
-     "title": "Pancrase & Friends",
-     "dateStart": "2026-12-18",
+     "id": "lm-27b-flat-4",
+     "title": "Spanish Moon",
+     "dateStart": "2027-01-08",
      "dateEnd": null,
      "type": "concert",
      "location": "27B Flat, Sint-Jakobsstraat 15, 8000 Brugge",
@@ -20,7 +20,20 @@
      "sources": [
       "https://www.27bflat.be/nl/agenda"
      ],
-     "note": "20:30 · €15 · blues & soul"
+     "note": "20:30 · €15"
+    },
+    {
+     "id": "lm-27b-flat-5",
+     "title": "Dirty 5",
+     "dateStart": "2027-01-15",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "27B Flat, Sint-Jakobsstraat 15, 8000 Brugge",
+     "partners": [],
+     "sources": [
+      "https://www.27bflat.be/nl/agenda"
+     ],
+     "note": "20:30 · €15 · blues"
     }
    ]
   },

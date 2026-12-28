@@ -75,110 +75,6 @@
    "basis": "Own site: 'Live music Thursday to Sunday'",
    "events": [
     {
-     "id": "lm-sounds-jazz-club-19",
-     "title": "Enissaï + jam",
-     "dateStart": "2026-12-10",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "20:00 · €10 · jazz & dream-pop"
-    },
-    {
-     "id": "lm-sounds-jazz-club-9",
-     "title": "Under the Reefs Orchestra",
-     "dateStart": "2026-12-11",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "20:00 · €12 · jazz & post-rock"
-    },
-    {
-     "id": "lm-sounds-jazz-club-25",
-     "title": "Salsa Night – Tumbao Cubano",
-     "dateStart": "2026-12-12",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "20:00 · €15 · latin"
-    },
-    {
-     "id": "lm-sounds-jazz-club-26",
-     "title": "Half § Half – Bal pop du dimanche",
-     "dateStart": "2026-12-13",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "16:00 · €8"
-    },
-    {
-     "id": "lm-sounds-jazz-club-20",
-     "title": "Lorenzo Di Maio – Ruby",
-     "dateStart": "2026-12-16",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "20:00 · €12 · jazz"
-    },
-    {
-     "id": "lm-sounds-jazz-club-21",
-     "title": "Karim Baggili",
-     "dateStart": "2026-12-17",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "20:00 · €12 · Mediterranean & flamenco"
-    },
-    {
-     "id": "lm-sounds-jazz-club-27",
-     "title": "Chamaquiando – Salsa Night",
-     "dateStart": "2026-12-19",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "20:00 · €15 · latin"
-    },
-    {
-     "id": "lm-sounds-jazz-club-28",
-     "title": "La Nouvelle Flibuste – Big band à pied",
-     "dateStart": "2026-12-20",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "Sounds Jazz Club, Rue de la Tulipe 28, 1050 Ixelles",
-     "partners": [],
-     "sources": [
-      "https://www.sounds.brussels/agenda/"
-     ],
-     "note": "17:00 · €10 · big band"
-    },
-    {
      "id": "lm-sounds-jazz-club-29",
      "title": "Latidos del Sur + Pura Candela (Christmas party)",
      "dateStart": "2026-12-22",
@@ -199,190 +95,6 @@
    "source": "https://www.themusicvillage.com/en",
    "basis": "Own site: 'live music six to seven days a week, all year long, with more than 300 live concerts per year'",
    "events": [
-    {
-     "id": "lm-music-village-46",
-     "title": "Golden Hits – 70s, 80s, 90s",
-     "dateStart": "2026-12-07",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · groove jam session"
-    },
-    {
-     "id": "lm-music-village-33",
-     "title": "Marco Marcelletti Quartet – Songs from Italy",
-     "dateStart": "2026-12-08",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · jazz jam"
-    },
-    {
-     "id": "lm-music-village-34",
-     "title": "Odone/La Rocca/Milone Trio",
-     "dateStart": "2026-12-09",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · jazz"
-    },
-    {
-     "id": "lm-music-village-13",
-     "title": "Paolo Loveri Trio + Alessandra Dambra",
-     "dateStart": "2026-12-10",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/concerts/2026-12-10-20-30",
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 (doors 19:30) · vocal jazz"
-    },
-    {
-     "id": "lm-music-village-35",
-     "title": "Laurent Doumont – l'Americano",
-     "dateStart": "2026-12-11",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · soul"
-    },
-    {
-     "id": "lm-music-village-14",
-     "title": "Belgian Italian Jazz Orchestra – the Italian Golden Era",
-     "dateStart": "2026-12-12",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/concerts/2026-12-12-20-30",
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 (doors 19:30) · big band"
-    },
-    {
-     "id": "lm-music-village-36",
-     "title": "Pino Daniele: The guitar legacy",
-     "dateStart": "2026-12-13",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · tribute"
-    },
-    {
-     "id": "lm-music-village-37",
-     "title": "X-Mas Jazz Mood",
-     "dateStart": "2026-12-14",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · jazz"
-    },
-    {
-     "id": "lm-music-village-38",
-     "title": "Attilio Sepe Quartet",
-     "dateStart": "2026-12-15",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · jazz jam"
-    },
-    {
-     "id": "lm-music-village-39",
-     "title": "Mania",
-     "dateStart": "2026-12-16",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · jazz"
-    },
-    {
-     "id": "lm-music-village-40",
-     "title": "Triton – Shout! celebrating 100 years of the Boswell sisters",
-     "dateStart": "2026-12-17",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · vocal jazz"
-    },
-    {
-     "id": "lm-music-village-41",
-     "title": "Michel Mainil – Saudade 4tet",
-     "dateStart": "2026-12-18",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · Latin jazz"
-    },
-    {
-     "id": "lm-music-village-42",
-     "title": "Peter Hertmans String Septet: Elegy for the World",
-     "dateStart": "2026-12-19",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · jazz"
-    },
-    {
-     "id": "lm-music-village-43",
-     "title": "Christmas with Emilie Mover",
-     "dateStart": "2026-12-20",
-     "dateEnd": null,
-     "type": "concert",
-     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
-     "partners": [],
-     "sources": [
-      "https://www.themusicvillage.com/en/program/upcoming-concerts"
-     ],
-     "note": "20:30 · vocal jazz"
-    },
     {
      "id": "lm-music-village-44",
      "title": "Adinda Hertmans invites",
@@ -551,9 +263,321 @@
       "https://www.themusicvillage.com/en/program/upcoming-concerts"
      ],
      "note": "20:30 · soul jam"
+    },
+    {
+     "id": "lm-music-village-59",
+     "title": "Daniele Martini plays Coltrane part 2",
+     "dateStart": "2027-01-05",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · jazz jam"
+    },
+    {
+     "id": "lm-music-village-60",
+     "title": "Carte Blanche to Wouter Van den Broeck – Organ quartet",
+     "dateStart": "2027-01-06",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · organ jazz"
+    },
+    {
+     "id": "lm-music-village-61",
+     "title": "Tribute to the Benny Goodman Small Combo",
+     "dateStart": "2027-01-07",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · swing"
+    },
+    {
+     "id": "lm-music-village-62",
+     "title": "Zouratie Koné Afro-Jazz-Mandingo feat. Toine Thys",
+     "dateStart": "2027-01-08",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · Afro jazz"
+    },
+    {
+     "id": "lm-music-village-63",
+     "title": "A Tribute to Louis Prima & Keely Smith",
+     "dateStart": "2027-01-09",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · swing"
+    },
+    {
+     "id": "lm-music-village-64",
+     "title": "Chrystel Wautier – Tribute to Norah Jones",
+     "dateStart": "2027-01-10",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · vocal jazz"
+    },
+    {
+     "id": "lm-music-village-65",
+     "title": "Magdalena Serio opens the Latin jazz jam",
+     "dateStart": "2027-01-11",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · Latin jazz jam"
+    },
+    {
+     "id": "lm-music-village-66",
+     "title": "Fifth Phase Quintet – Tribute to Horace Silver",
+     "dateStart": "2027-01-12",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · jazz jam"
+    },
+    {
+     "id": "lm-music-village-67",
+     "title": "Wouter Van den Broeck Organ Trio",
+     "dateStart": "2027-01-13",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · organ jazz"
+    },
+    {
+     "id": "lm-music-village-68",
+     "title": "Jazztutta Braz 4",
+     "dateStart": "2027-01-14",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · Latin jazz"
+    },
+    {
+     "id": "lm-music-village-69",
+     "title": "Federico Milone – Before We Were (album release)",
+     "dateStart": "2027-01-15",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · jazz"
+    },
+    {
+     "id": "lm-music-village-70",
+     "title": "Robert Jukic – In the land of...",
+     "dateStart": "2027-01-16",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · jazz"
+    },
+    {
+     "id": "lm-music-village-71",
+     "title": "The Jazztette",
+     "dateStart": "2027-01-17",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · jazz standards"
+    },
+    {
+     "id": "lm-music-village-72",
+     "title": "Orisha & The Voodoo Machine",
+     "dateStart": "2027-01-18",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · Afro-Latin jam"
+    },
+    {
+     "id": "lm-music-village-73",
+     "title": "Matthieu Ablain Quartet",
+     "dateStart": "2027-01-19",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · swing music week"
+    },
+    {
+     "id": "lm-music-village-74",
+     "title": "Mathieu Najean Quartet",
+     "dateStart": "2027-01-20",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · swing"
+    },
+    {
+     "id": "lm-music-village-75",
+     "title": "Buster and the Swing",
+     "dateStart": "2027-01-21",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · swing music week"
+    },
+    {
+     "id": "lm-music-village-76",
+     "title": "Swing to Bop: Charlie Christian & Benny Goodman Sextet",
+     "dateStart": "2027-01-22",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · swing music week"
+    },
+    {
+     "id": "lm-music-village-77",
+     "title": "Brussels Swing Machine",
+     "dateStart": "2027-01-23",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · swing music week"
+    },
+    {
+     "id": "lm-music-village-78",
+     "title": "Sam Opstaele Quartet",
+     "dateStart": "2027-01-24",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · gypsy jazz"
+    },
+    {
+     "id": "lm-music-village-79",
+     "title": "Afro Jazz Fusion",
+     "dateStart": "2027-01-25",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · Afro jazz jam"
+    },
+    {
+     "id": "lm-music-village-80",
+     "title": "Philly Joe Jones & Sheng: a musical encounter",
+     "dateStart": "2027-01-26",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · jazz jam"
+    },
+    {
+     "id": "lm-music-village-81",
+     "title": "Wouter Van den Broeck Piano Trio",
+     "dateStart": "2027-01-27",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · jazz"
+    },
+    {
+     "id": "lm-music-village-82",
+     "title": "Igor Gehenot invites Adinda Hertmans",
+     "dateStart": "2027-01-28",
+     "dateEnd": null,
+     "type": "concert",
+     "location": "The Music Village, Rue des Pierres 50, 1000 Brussels",
+     "partners": [],
+     "sources": [
+      "https://www.themusicvillage.com/en/program/upcoming-concerts"
+     ],
+     "note": "20:30 · vocal jazz"
     }
    ],
-   "checked": "2026-12-07"
+   "checked": "2026-12-21"
   }
  }
 }
